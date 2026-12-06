@@ -1,6 +1,9 @@
 ## Hi there 👋
 
-![月亮贪吃蛇动画，吃到金色月亮后长三格](moon-snake-preview.gif)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Calderic/Calderic/main/moon-snake-dark.gif">
+  <img src="https://raw.githubusercontent.com/Calderic/Calderic/main/moon-snake-preview.gif" alt="青绿色贪吃蛇沿 Calderic 的公开 GitHub 贡献图移动">
+</picture>
 
 <!--
 **Calderic/Calderic** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
