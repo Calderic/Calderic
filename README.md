@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+![月亮贪吃蛇动画，吃到金色月亮后长三格](moon-snake-preview.gif)
+
 <!--
 **Calderic/Calderic** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
